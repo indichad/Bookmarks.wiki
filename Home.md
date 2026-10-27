@@ -13,4 +13,5 @@ https://github.com/yorukot/superfile
 https://github.com/public-apis/public-apis
 
 
+https://github.com/topics/agent-skills
 
